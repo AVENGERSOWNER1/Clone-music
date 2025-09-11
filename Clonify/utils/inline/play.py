@@ -238,7 +238,7 @@ def stream_markup2(_, chat_id):
         ],
 [
             InlineKeyboardButton(
-                text="ᴏᴡɴᴇʀ", url=f"https://t.me/AvengersNetwork"
+                text="ᴏᴡɴᴇʀ", url=f"https://t.me/iTzAvengers"
             ),
             InlineKeyboardButton(
                 text="ᴄʜᴀᴛ", url=f"https://t.me/+ijVUQc7TNEUwNmNl"

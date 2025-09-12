@@ -29,6 +29,11 @@
       "value": "",
       "required": true
     },
+    "API_KEY": {
+      "description": "INSERT YOUTUBE API KEY ;- @UTTAM470",
+      "value": "",
+      "required": false
+    },
     "MONGO_DB_URI": {
       "description": "Get a mongodb url from https://cloud.mongodb.com.",
       "value": "",

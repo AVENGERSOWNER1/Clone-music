@@ -36,7 +36,7 @@ pycryptodome
 pydub
 pyfiglet
 pykeyboard
-pyrofork
+kurigram
 # pyrogram==2.0.106
 #git+https://github.com/KurimuzonAkuma/pyrogram.git
 python-dotenv
